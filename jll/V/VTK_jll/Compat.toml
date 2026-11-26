@@ -45,7 +45,7 @@ NetCDF_jll = "401.1000.0-401"
 ["9.6.2"]
 HDF5_jll = "2.1.2-2.1"
 
-["9.6.2-9"]
+["9.6.2-9.7.1"]
 MPICH_jll = "5.0.1-5"
 MPItrampoline_jll = "5.5.6-5"
 OpenMPI_jll = ["4.1.9-4", "5.0.11-5"]
@@ -61,3 +61,9 @@ HDF5_jll = "2.2.1-2"
 ["9.7-9"]
 FFMPEG_nogpl_jll = "9"
 HDF5_jll = "2.2.2-2"
+
+["9.7.2-9"]
+MPICH_jll = "5.0.3-5"
+MPItrampoline_jll = "5.5.7-5"
+MicrosoftMPI_jll = "10.1.5-10"
+OpenMPI_jll = ["4.1.11-4", "5.0.14-5"]
